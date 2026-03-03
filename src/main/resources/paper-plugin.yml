@@ -1,0 +1,4 @@
+name: SCTabList
+version: '1.0-SNAPSHOT'
+main: br.com.caiomoizes.scTabList.SCTabList
+api-version: '1.21'
